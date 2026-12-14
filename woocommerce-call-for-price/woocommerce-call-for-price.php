@@ -3,14 +3,14 @@
  * Plugin Name: Call for Price for WooCommerce
  * Plugin URI: https://www.tychesoftwares.com/store/premium-plugins/woocommerce-call-for-price-plugin/
  * Description: Plugin extends WooCommerce by outputting "Call for Price" when price field for product is left empty.
- * Version: 4.4.0
+ * Version: 4.4.1
  * Author: Tyche Softwares
  * Author URI: https://www.tychesoftwares.com/
  * Text Domain: woocommerce-call-for-price
  * Domain Path: /languages
  * Copyright: � 2021 Tyche Softwares
- * WC tested up to: 10.9.4
- * Tested up to: 7.0
+ * WC tested up to: 11.3.2
+ * Tested up to: 7.2
  * Requires Plugins: woocommerce
  * Requires PHP: 7.4
  * Requires at least: 6.0

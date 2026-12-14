@@ -1,5 +1,8 @@
 *** Call for Price for WooCommerce ***
 
+2026-12-14 - version 4.4.1
+* Fix - The plugin interface is not responsive on mobile devices.
+
 2026-07-13 - version 4.4.0
 * New – React-based admin interface for General and Product Types pages.
 * Dev – Introduced a REST API layer (cfp-pro/v1) for plugin settings, product meta, migration, and license operations.

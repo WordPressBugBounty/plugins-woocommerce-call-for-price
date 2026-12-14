@@ -2,8 +2,8 @@
 Contributors: tychesoftwares
 Tags: woocommerce, call for price, request a quote
 Requires at least: 4.4
-Tested up to: 7.0
-Stable tag: 4.4.0
+Tested up to: 7.2
+Stable tag: 4.4.1
 Requires PHP: 7.4
 License: GNU General Public License v3.0
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
@@ -223,6 +223,9 @@ Yes. The plugin can continue displaying stock availability even when the product
 Yes, in "WooCommerce > Settings > Call for Price" you can set if you want text to be shown on single product page, products archive page, related products and/or home page.
 
 == Changelog ==
+
+= 4.4.1 - 14/12/2026 =
+* Fix - The plugin interface is not responsive on mobile devices.
 
 = 4.4.0 - 13/07/2026 =
 * New – React-based admin interface for General and Product Types pages.
